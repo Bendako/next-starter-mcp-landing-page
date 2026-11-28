@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <section>
         <h2>1. Who we are</h2>
         <p>
-          This website promotes the Next.js Starter MCP kit, a digital product made by btd (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
+          This website promotes the Next.js Starter MCP kit, a digital product made by BTDLabs (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
           Contact: <a href="mailto:bendk1994@gmail.com" className="underline">bendk1994@gmail.com</a>.
         </p>
       </section>

@@ -61,7 +61,7 @@ export default function Footer() {
         </div>
 
         <div className="py-6 border-t border-slate-800 text-sm text-slate-400">
-          <span>&copy; 2026 btd. All rights reserved.</span>
+          <span>&copy; 2026 BTDLabs. All rights reserved.</span>
         </div>
       </div>
     </footer>

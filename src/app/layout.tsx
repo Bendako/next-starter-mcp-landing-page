@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Next.js Starter MCP - a local Next.js starter kit',
   description: 'A Bash generator and a local stdio MCP server that create Next.js apps with TypeScript, Tailwind CSS and optional Clerk and Convex scaffolding. One-time payment, source code included.',
   keywords: ['Next.js', 'MCP', 'Claude Desktop', 'TypeScript', 'Tailwind CSS', 'Convex', 'Clerk', 'starter kit'],
-  authors: [{ name: 'btd' }],
+  authors: [{ name: 'BTDLabs' }],
   openGraph: {
     title: 'Next.js Starter MCP',
     description: 'A local Next.js starter kit: Bash generator plus stdio MCP server',
