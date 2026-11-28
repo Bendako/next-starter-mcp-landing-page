@@ -13,7 +13,7 @@ export default function TermsPage() {
         <h2>1. Who these terms are with</h2>
         <p>
           These terms cover your use of this website and your purchase of the Next.js Starter MCP kit (the &ldquo;Product&rdquo;), made by
-          btd. Contact: <a href="mailto:bendk1994@gmail.com" className="underline">bendk1994@gmail.com</a>.
+          BTDLabs. Contact: <a href="mailto:bendk1994@gmail.com" className="underline">bendk1994@gmail.com</a>.
         </p>
       </section>
 
